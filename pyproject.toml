@@ -1,0 +1,7 @@
+[project]
+name = "hello-world"
+version = "0.1.0"
+description = "The repository for my learning journey."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
